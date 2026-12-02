@@ -1,6 +1,6 @@
-# sinter · Landing
+# INNA · Landing
 
-Landing page de **sinter** (desarrollo web, tiendas online y software a medida).
+Landing page de **INNA** (desarrollo web, tiendas online y software a medida).
 
 Es un sitio estático (HTML + CSS + JS, sin build ni backend). Todo vive en `public/`:
 

@@ -72,6 +72,50 @@
     reveals.forEach(function (el) { el.classList.add("is-in"); });
   }
 
+  /* Hero: escala la escena (580x520) al ancho disponible */
+  var visual = document.querySelector(".hero-visual");
+  function escalarEscena() {
+    if (!visual) return;
+    visual.style.setProperty("--s", Math.min(1, visual.clientWidth / 580).toFixed(3));
+  }
+  window.addEventListener("resize", escalarEscena);
+  escalarEscena();
+
+  /* Hero: el panel cambia el precio y se actualiza en la tienda y el celular */
+  var precios = ["$ 32.000", "$ 34.500", "$ 29.900"];
+  var input = document.querySelector(".ad-input");
+  var toast = document.querySelector(".ad-toast");
+  var enTienda = document.querySelectorAll(".store [data-precio], .phone [data-precio]");
+  var reducido = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (input && !reducido) {
+    var i = 0;
+    setInterval(function () {
+      i = (i + 1) % precios.length;
+      var nuevo = precios[i];
+      var txt = "$ ";
+      input.textContent = txt;
+      var digitos = nuevo.slice(2).split("");
+      var t = setInterval(function () {
+        txt += digitos.shift();
+        input.textContent = txt;
+        if (!digitos.length) {
+          clearInterval(t);
+          setTimeout(function () {
+            toast.classList.add("is-on");
+            enTienda.forEach(function (el) {
+              el.textContent = nuevo;
+              el.classList.add("flash");
+            });
+            setTimeout(function () {
+              toast.classList.remove("is-on");
+              enTienda.forEach(function (el) { el.classList.remove("flash"); });
+            }, 1600);
+          }, 350);
+        }
+      }, 120);
+    }, 4200);
+  }
+
   /* Formulario → WhatsApp con el mensaje armado */
   var form = document.getElementById("form-contacto");
   if (form) {
@@ -92,7 +136,7 @@
 
       var data = new FormData(form);
       var texto =
-        "Hola sinter! Soy " + data.get("nombre").trim() + " (" + data.get("email").trim() + ").\n" +
+        "Hola INNA! Soy " + data.get("nombre").trim() + " (" + data.get("email").trim() + ").\n" +
         "Necesito: " + data.get("servicio") + ".\n\n" +
         data.get("mensaje").trim();
 

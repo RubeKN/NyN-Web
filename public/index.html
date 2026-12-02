@@ -3,17 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>sinter · Desarrollo web y software a medida</title>
+  <title>INNA · Desarrollo web y software a medida</title>
   <meta name="description" content="Diseñamos y desarrollamos páginas web, tiendas online y sistemas a medida. Trabajás directo con el equipo que construye tu proyecto, de principio a fin.">
   <meta name="theme-color" content="#04101f">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="sinter · Desarrollo web y software a medida">
+  <meta property="og:title" content="INNA · Desarrollo web y software a medida">
   <meta property="og:description" content="Páginas web, tiendas online y sistemas a medida. Trabajás directo con el equipo que construye tu proyecto.">
-  <meta property="og:image" content="/img/logo-sinter.png">
+  <meta property="og:image" content="/img/favicon.png">
   <meta property="og:locale" content="es_AR">
   <meta name="twitter:card" content="summary">
-  <link rel="icon" type="image/png" href="/img/logo-sinter.png">
-  <link rel="apple-touch-icon" href="/img/logo-sinter.png">
+  <link rel="icon" type="image/png" href="/img/favicon.png">
+  <link rel="apple-touch-icon" href="/img/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
@@ -26,10 +26,7 @@
 
   <header class="nav" id="nav">
     <div class="nav-inner">
-      <a href="#inicio" class="logo" aria-label="sinter, ir al inicio">
-        <img src="/img/logo-sinter.png" alt="" width="40" height="40">
-        <span>sinter</span>
-      </a>
+      <a href="#inicio" class="logo" aria-label="INNA, ir al inicio">INNA</a>
       <button type="button" class="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-links">
         <span></span><span></span>
       </button>
@@ -65,60 +62,80 @@
           </div>
           <ul class="hero-checks reveal" style="--d:320ms">
             <li>Código 100% a medida</li>
-            <li>Respuesta en 24h</li>
+            <li>Atención personalizada</li>
             <li>Sin intermediarios</li>
           </ul>
         </div>
 
         <div class="hero-visual reveal" style="--d:200ms" aria-hidden="true">
-          <div class="browser">
-            <div class="browser-bar">
-              <i></i><i></i><i></i>
-              <span class="browser-url">tutienda.com</span>
-            </div>
-            <div class="store">
-              <div class="store-top">
-                <b>tu tienda</b>
-                <span>Nuevo · Hombre · Mujer · Sale</span>
+          <svg width="0" height="0" style="position:absolute">
+            <symbol id="g-shirt" viewBox="0 0 100 100"><path d="M36 12 21 18 8 36l12 8 6-6v54h48V38l6 6 12-8-13-18-15-6c-3 6-8 9-14 9s-11-3-14-9Z"/></symbol>
+            <symbol id="g-pants" viewBox="0 0 100 100"><path d="M27 8h46l7 84H59L50 38l-9 54H20Z"/></symbol>
+            <symbol id="g-coat" viewBox="0 0 100 100"><path d="M35 8 20 15 9 40l3 52h18V44l3-4v52h34V40l3 4v48h18l3-52-11-25-15-7-15 22Z"/></symbol>
+          </svg>
+          <div class="stage">
+
+            <!-- Tienda online -->
+            <div class="win store">
+              <div class="win-bar"><i></i><i></i><i></i><span class="win-url">tumarca.com.ar</span></div>
+              <div class="st-nav">
+                <b>tu marca</b>
+                <span>Mujer</span><span>Hombre</span><span>Novedades</span>
+                <em class="st-bag">2</em>
               </div>
-              <div class="store-banner">
-                <div>
-                  <small>Nueva colección</small>
-                  <strong>Otoño 2026</strong>
-                  <span class="store-cta">Comprar ahora</span>
+              <div class="st-hero">
+                <div class="st-copy">
+                  <small>Temporada otoño</small>
+                  <strong>Lo esencial,<br>bien hecho.</strong>
+                  <span class="st-btn">Ver colección</span>
                 </div>
-                <div class="store-banner-art"></div>
-              </div>
-              <div class="store-grid">
-                <div class="item"><i class="t1"></i><b>Camisa</b><em>$ 32.000</em></div>
-                <div class="item"><i class="t2"></i><b>Remera</b><em>$ 18.000</em></div>
-                <div class="item"><i class="t3"></i><b>Pantalón</b><em>$ 41.000</em></div>
-                <div class="item"><i class="t4"></i><b>Campera</b><em>$ 54.000</em></div>
+                <div class="st-img">
+                  <svg class="st-g1"><use href="#g-coat"/></svg>
+                  <svg class="st-g2"><use href="#g-shirt"/></svg>
+                  <span class="st-tag">Nuevo</span>
+                </div>
               </div>
             </div>
-          </div>
 
-          <div class="phone">
-            <div class="phone-notch"></div>
-            <div class="phone-screen">
-              <div class="phone-top"><b>tu tienda</b><span class="bag"></span></div>
-              <div class="phone-product"></div>
-              <small>Nueva colección</small>
-              <strong>Camisa azul</strong>
-              <em>$ 32.000</em>
-              <span class="phone-btn">Agregar al carrito</span>
+            <!-- Panel de administración -->
+            <div class="win admin">
+              <div class="win-bar"><i></i><i></i><i></i><span class="win-url">Panel · tu marca</span></div>
+              <div class="ad-body">
+                <div class="ad-side">
+                  <span class="ad-logo"></span>
+                  <span></span><span class="on"></span><span></span><span></span>
+                </div>
+                <div class="ad-main">
+                  <div class="ad-head"><b>Productos</b><span class="ad-new">+ Nuevo</span></div>
+                  <div class="ad-kpis">
+                    <div><small>Ventas hoy</small><b>$ 248.900</b><em>▲ 12%</em></div>
+                    <div><small>Pedidos</small><b>18</b><em>▲ 4</em></div>
+                  </div>
+                  <div class="ad-table">
+                    <div class="ad-th"><span>Producto</span><span>Stock</span><span>Precio</span></div>
+                    <div class="ad-tr is-edit"><span><i class="c1"></i>Camisa lino</span><span>24</span><span class="ad-input" data-precio>$ 32.000</span></div>
+                    <div class="ad-tr"><span><i class="c2"></i>Sweater</span><span>12</span><span>$ 38.000</span></div>
+                    <div class="ad-tr"><span><i class="c3"></i>Pantalón</span><span>31</span><span>$ 41.000</span></div>
+                  </div>
+                  <div class="ad-toast">✓ Precio actualizado en la tienda</div>
+                </div>
+              </div>
             </div>
-          </div>
 
-          <div class="float-card float-sale">
-            <span class="float-icon">
-              <svg viewBox="0 0 20 20"><path d="m5 10 3.2 3.2L15 6.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </span>
-            <div><b>Nueva venta</b><small>Camisa azul · $ 32.000</small></div>
-          </div>
-          <div class="float-card float-speed">
-            <div class="ring"><span>98</span></div>
-            <div><b>Rendimiento</b><small>Rápida en celular</small></div>
+            <!-- Celular -->
+            <div class="phone">
+              <div class="phone-notch"></div>
+              <div class="phone-screen">
+                <div class="ph-top"><b>tu marca</b><em class="st-bag">2</em></div>
+                <div class="ph-img"><svg><use href="#g-shirt"/></svg></div>
+                <small>Temporada otoño</small>
+                <strong>Camisa lino</strong>
+                <em class="ph-price" data-precio>$ 32.000</em>
+                <div class="ph-sizes"><span>S</span><span class="on">M</span><span>L</span></div>
+                <span class="ph-btn">Agregar al carrito</span>
+              </div>
+            </div>
+
           </div>
         </div>
       </div>
@@ -301,10 +318,7 @@
   <footer class="footer">
     <div class="container footer-inner">
       <div class="footer-brand">
-        <a href="#inicio" class="logo logo-light">
-          <img src="/img/logo-sinter.png" alt="" width="36" height="36">
-          <span>sinter</span>
-        </a>
+        <a href="#inicio" class="logo logo-light">INNA</a>
         <p>Desarrollo web, tiendas online y software a medida. Trabajás directo con el equipo que construye tu proyecto.</p>
       </div>
       <nav class="footer-links" aria-label="Pie de página">
@@ -320,7 +334,7 @@
       </div>
     </div>
     <div class="container footer-bottom">
-      <span>© <span id="anio">2026</span> sinter. Páginas web, tiendas y sistemas a medida.</span>
+      <span>© <span id="anio">2026</span> INNA. Páginas web, tiendas y sistemas a medida.</span>
       <a href="#inicio" class="to-top">Volver arriba ↑</a>
     </div>
   </footer>
