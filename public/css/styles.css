@@ -378,6 +378,7 @@ p { margin: 0; }
 }
 .about { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 72px; align-items: center; }
 .about-copy > p { color: #d5dee8; font-size: 1.08rem; margin-bottom: 16px; }
+.about-copy > p strong { color: var(--cream); font-weight: 600; }
 .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 36px; }
 .stat { padding: 22px 18px; border-radius: var(--radius); background: rgba(246,244,241,.04); border: 1px solid var(--line-dark); }
 .stat b { display: block; font: 800 2rem/1 var(--font-display); color: var(--copper-300); letter-spacing: -0.03em; margin-bottom: 8px; }
