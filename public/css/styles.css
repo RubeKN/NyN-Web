@@ -141,7 +141,6 @@ p { margin: 0; }
 .nav-inner { height: 100%; display: flex; align-items: center; justify-content: space-between; max-width: 1200px; margin: 0 auto; padding: 0 24px; }
 
 .logo { display: inline-flex; align-items: center; text-decoration: none; color: var(--cream); font: 800 1.7rem/1 var(--font-display); letter-spacing: .08em; }
-.logo::after { content: ""; width: 7px; height: 7px; margin-left: 3px; align-self: flex-end; margin-bottom: 4px; border-radius: 50%; background: var(--copper); }
 .nav-links { display: flex; align-items: center; gap: 6px; }
 .nav-links a:not(.btn) {
   position: relative;
