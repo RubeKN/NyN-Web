@@ -545,7 +545,8 @@ p { margin: 0; }
   .hero-inner { grid-template-columns: 1fr; gap: 64px; }
   .hero-copy { text-align: center; }
   .hero-copy .lead { margin: 0 auto; }
-  .hero-actions,   .hero-visual { width: 100%; max-width: 600px; margin: 0 auto; }
+  .hero-actions { justify-content: center; }
+  .hero-visual { width: 100%; max-width: 600px; margin: 0 auto; }
   .services { grid-template-columns: 1fr; max-width: 640px; margin: 0 auto; }
   .about { grid-template-columns: 1fr; gap: 48px; }
   .steps { grid-template-columns: 1fr 1fr; gap: 48px 22px; }
