@@ -152,4 +152,61 @@
       form.reset();
     });
   }
+  /* ---------- Cómo trabajamos: etapas + escena animada ---------- */
+  var flow = document.querySelector(".flow");
+  if (flow) {
+    var fItems = flow.querySelectorAll(".flow-item");
+    var fScenes = flow.querySelectorAll(".fv-scene");
+    var fCopy = flow.querySelector(".flow-copy");
+    var fList = flow.querySelector(".flow-list");
+    var fCur = 0, fTimer = null, fVisible = false, FLOW_T = 6000;
+    var canHover = window.matchMedia("(hover: hover)").matches;
+    flow.style.setProperty("--flow-t", FLOW_T / 1000 + "s");
+
+    var moverPerilla = function () {
+      var it = fItems[fCur];
+      var y = it.getBoundingClientRect().top - fCopy.getBoundingClientRect().top + it.offsetHeight / 2;
+      flow.style.setProperty("--ky", y + "px");
+    };
+    var programar = function () {
+      clearTimeout(fTimer);
+      if (fVisible && !flow.classList.contains("is-paused")) {
+        fTimer = setTimeout(function () { mostrar((fCur + 1) % fItems.length); }, FLOW_T);
+      }
+    };
+    var mostrar = function (i) {
+      if (i !== fCur) {
+        fItems[fCur].classList.remove("is-active");
+        fItems[fCur].setAttribute("aria-selected", "false");
+        fScenes[fCur].classList.remove("is-active");
+        fCur = i;
+        fItems[i].classList.add("is-active");
+        fItems[i].setAttribute("aria-selected", "true");
+        fScenes[i].classList.add("is-active");
+      }
+      moverPerilla();
+      programar();
+    };
+
+    fItems.forEach(function (it, i) {
+      if (canHover) it.addEventListener("mouseenter", function () { mostrar(i); });
+      it.addEventListener("focus", function () { mostrar(i); });
+      it.addEventListener("click", function () { mostrar(i); });
+    });
+    if (canHover) {
+      fList.addEventListener("mouseenter", function () { flow.classList.add("is-paused", "is-hover"); clearTimeout(fTimer); });
+      fList.addEventListener("mouseleave", function () { flow.classList.remove("is-paused", "is-hover"); programar(); });
+    }
+
+    if ("IntersectionObserver" in window) {
+      new IntersectionObserver(function (entries) {
+        fVisible = entries[0].isIntersecting;
+        flow.classList.toggle("is-running", fVisible);
+        programar();
+      }, { threshold: 0.35 }).observe(flow);
+    }
+    window.addEventListener("resize", moverPerilla);
+    window.addEventListener("load", moverPerilla);
+    moverPerilla();
+  }
 })();

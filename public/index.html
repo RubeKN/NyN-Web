@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>INNA · Desarrollo web y software a medida</title>
   <meta name="description" content="Diseñamos y desarrollamos páginas web, tiendas online y sistemas a medida. Trabajás directo con el equipo que construye tu proyecto, de principio a fin.">
-  <meta name="theme-color" content="#04101f">
+  <meta name="theme-color" content="#0d1117">
   <meta property="og:type" content="website">
   <meta property="og:title" content="INNA · Desarrollo web y software a medida">
   <meta property="og:description" content="Páginas web, tiendas online y sistemas a medida. Trabajás directo con el equipo que construye tu proyecto.">
@@ -16,8 +16,9 @@
   <link rel="apple-touch-icon" href="/img/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/styles.css?v=17">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css?v=18">
+  <link rel="stylesheet" href="/css/dev.css?v=1">
   <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
@@ -223,34 +224,102 @@
     <!-- PROCESO -->
     <section id="como-trabajamos" class="section section-light">
       <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">Proceso</span>
-          <h2>Cómo <em class="accent">trabajamos</em></h2>
-          <p>Un proceso simple y claro, para que sepas en todo momento en qué punto está tu proyecto.</p>
-        </div>
+        <div class="flow">
+          <div class="flow-copy reveal">
+            <div class="flow-rail" aria-hidden="true"><span class="flow-dot"></span><span class="flow-knob"><i></i><i></i><i></i><i></i></span></div>
 
-        <ol class="steps">
-          <li class="step reveal">
-            <span class="step-num">01</span>
-            <h3>Escuchamos</h3>
-            <p>Charlamos sobre tu negocio, tus objetivos y lo que necesitás, para entender bien qué vamos a construir.</p>
-          </li>
-          <li class="step reveal" style="--d:90ms">
-            <span class="step-num">02</span>
-            <h3>Te proponemos</h3>
-            <p>Te enviamos una propuesta con alcance, tiempos y costo definidos antes de empezar. Sin sorpresas.</p>
-          </li>
-          <li class="step reveal" style="--d:180ms">
-            <span class="step-num">03</span>
-            <h3>Construimos juntos</h3>
-            <p>Te mostramos avances reales a medida que trabajamos, y ajustamos lo que haga falta en el camino.</p>
-          </li>
-          <li class="step reveal" style="--d:270ms">
-            <span class="step-num">04</span>
-            <h3>Entregamos y acompañamos</h3>
-            <p>Publicamos tu proyecto, te enseñamos a administrarlo y seguimos cerca para lo que necesites.</p>
-          </li>
-        </ol>
+            <span class="eyebrow">Proceso</span>
+            <h2>Cómo <em class="accent">trabajamos</em></h2>
+            <p class="flow-lead">Un proceso simple y claro, para que sepas en todo momento en qué punto está tu proyecto.</p>
+
+            <ol class="flow-list" role="tablist" aria-label="Etapas del proceso">
+              <li>
+                <button type="button" class="flow-item is-active" role="tab" aria-selected="true" aria-controls="fv-0" data-step="0">
+                  <svg class="flow-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.6L3 20.5l1.4-5.2A8.5 8.5 0 1 1 21 11.5Z"/></svg>
+                  <span class="flow-txt"><b>Escuchamos</b><small>Charlamos sobre tu negocio, tus objetivos y lo que necesitás, para entender bien qué vamos a construir.</small></span>
+                  <span class="flow-bar" aria-hidden="true"><i></i></span>
+                </button>
+              </li>
+              <li>
+                <button type="button" class="flow-item" role="tab" aria-selected="false" aria-controls="fv-1" data-step="1">
+                  <svg class="flow-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8Z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>
+                  <span class="flow-txt"><b>Te proponemos</b><small>Te enviamos una propuesta con alcance, tiempos y costo definidos antes de empezar. Sin sorpresas.</small></span>
+                  <span class="flow-bar" aria-hidden="true"><i></i></span>
+                </button>
+              </li>
+              <li>
+                <button type="button" class="flow-item" role="tab" aria-selected="false" aria-controls="fv-2" data-step="2">
+                  <svg class="flow-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/></svg>
+                  <span class="flow-txt"><b>Construimos juntos</b><small>Te mostramos avances reales a medida que trabajamos, y ajustamos lo que haga falta en el camino.</small></span>
+                  <span class="flow-bar" aria-hidden="true"><i></i></span>
+                </button>
+              </li>
+              <li>
+                <button type="button" class="flow-item" role="tab" aria-selected="false" aria-controls="fv-3" data-step="3">
+                  <svg class="flow-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 15c-1.5 1.3-2 5-2 5s3.7-.5 5-2c.7-.8.7-2.1-.1-2.9a2.2 2.2 0 0 0-2.9-.1Z"/><path d="m12 15-3-3a22 22 0 0 1 2-4 13 13 0 0 1 11-6c0 2.7-.8 7.5-6 11a22 22 0 0 1-4 2Z"/><path d="M9 12H4s.6-3 2-4c1.6-1.1 5 0 5 0M12 15v5s3-.6 4-2c1.1-1.6 0-5 0-5"/></svg>
+                  <span class="flow-txt"><b>Entregamos y acompañamos</b><small>Publicamos tu proyecto, te enseñamos a administrarlo y seguimos cerca para lo que necesites.</small></span>
+                  <span class="flow-bar" aria-hidden="true"><i></i></span>
+                </button>
+              </li>
+            </ol>
+          </div>
+
+          <div class="flow-visual reveal" style="--d:120ms">
+            <div class="fv-frame">
+
+              <!-- 1. Escuchamos: conversación -->
+              <div class="fv-scene fv-chat is-active" id="fv-0" role="tabpanel">
+                <div class="fv-head"><span class="fv-av">TN</span><span><b>Tu negocio</b><small>en línea</small></span></div>
+                <div class="msg in" style="--i:0">Hola! Tengo una tienda de ropa y quiero empezar a vender online.</div>
+                <div class="msg out" style="--i:1">¡Buenísimo! Contanos cómo vendés hoy y qué te gustaría mejorar.</div>
+                <div class="msg in" style="--i:2">Por Instagram y WhatsApp, y el stock lo llevo en una planilla.</div>
+                <div class="msg out typing" style="--i:3"><i></i><i></i><i></i></div>
+              </div>
+
+              <!-- 2. Propuesta -->
+              <div class="fv-scene fv-doc" id="fv-1" role="tabpanel">
+                <div class="doc">
+                  <div class="doc-head"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8Z"/><path d="M14 3v5h5"/></svg><b>Propuesta</b><span>Tienda online</span></div>
+                  <ul>
+                    <li style="--i:0"><i></i><b>Alcance</b><em>Tienda + panel de stock</em></li>
+                    <li style="--i:1"><i></i><b>Tiempos</b><em>4 semanas</em></li>
+                    <li style="--i:2"><i></i><b>Costo</b><em>Precio cerrado</em></li>
+                    <li style="--i:3"><i></i><b>Soporte</b><em>Incluido</em></li>
+                  </ul>
+                  <span class="doc-stamp">Aprobada</span>
+                </div>
+              </div>
+
+              <!-- 3. Construimos -->
+              <div class="fv-scene fv-build" id="fv-2" role="tabpanel">
+                <svg class="bd-lines" viewBox="0 0 400 300" preserveAspectRatio="none" aria-hidden="true"><path d="M110 92 C200 92 200 150 290 150"/><path d="M110 208 C200 208 200 150 290 150"/></svg>
+                <div class="svc s1" style="--i:0"><span class="svc-top"><i class="svc-ico"></i><b>tienda</b></span><span class="svc-st"><i></i><em>Construyendo</em><em>Online</em></span></div>
+                <div class="svc s2" style="--i:1"><span class="svc-top"><i class="svc-ico"></i><b>panel</b></span><span class="svc-st"><i></i><em>Construyendo</em><em>Online</em></span></div>
+                <div class="svc s3" style="--i:2"><span class="svc-top"><i class="svc-ico"></i><b>api</b></span><span class="svc-st"><i></i><em>Construyendo</em><em>Online</em></span></div>
+                <div class="bd-log"><span>vista previa lista para revisar</span></div>
+              </div>
+
+              <!-- 4. Entregamos -->
+              <div class="fv-scene fv-live" id="fv-3" role="tabpanel">
+                <div class="live">
+                  <div class="live-bar"><i></i><i></i><i></i><span>tumarca.com.ar</span><em>Online</em></div>
+                  <div class="live-body">
+                    <div class="live-kpis">
+                      <div style="--i:0"><small>Visitas hoy</small><b>1.284</b></div>
+                      <div style="--i:1"><small>Pedidos</small><b>37</b></div>
+                      <div style="--i:2"><small>Disponibilidad</small><b>99,9%</b></div>
+                    </div>
+                    <svg class="live-chart" viewBox="0 0 300 110" preserveAspectRatio="none" aria-hidden="true">
+                      <path class="area" d="M0 96 L30 88 L60 92 L90 70 L120 74 L150 52 L180 58 L210 36 L240 40 L270 20 L300 14 L300 110 L0 110Z"/>
+                      <path class="line" d="M0 96 L30 88 L60 92 L90 70 L120 74 L150 52 L180 58 L210 36 L240 40 L270 20 L300 14"/>
+                    </svg>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -342,6 +411,6 @@
     <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.04 0C5.5 0 .16 5.33.16 11.89c0 2.1.55 4.14 1.59 5.95L0 24l6.3-1.65a11.9 11.9 0 0 0 5.73 1.46h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.41-8.43zM12.04 21.8h-.01a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.74.98 1-3.64-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.46-4.44 9.88-9.88 9.88zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.87 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/></svg>
   </a>
 
-  <script src="/js/main.js?v=17" defer></script>
+  <script src="/js/main.js?v=18" defer></script>
 </body>
 </html>
