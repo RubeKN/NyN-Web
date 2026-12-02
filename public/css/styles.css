@@ -37,7 +37,7 @@
 *::before,
 *::after { box-sizing: border-box; }
 
-html { scroll-behavior: smooth; scroll-padding-top: calc(var(--nav-h) + 12px); }
+html { scroll-behavior: smooth; scroll-padding-top: 0; }
 body {
   margin: 0;
   font-family: var(--font);
@@ -132,7 +132,7 @@ p { margin: 0; }
   border-bottom: 1px solid transparent;
 }
 .nav.is-scrolled {
-  background: rgba(4, 16, 31, 0.8);
+  background: rgba(4, 16, 31, 0.94);
   backdrop-filter: saturate(160%) blur(14px);
   -webkit-backdrop-filter: saturate(160%) blur(14px);
   border-bottom-color: var(--line-dark);
@@ -426,7 +426,7 @@ p { margin: 0; }
 .step p { color: var(--muted); font-size: 1rem; }
 
 /* Contact */
-.section-contact { padding-top: 40px; background: linear-gradient(var(--cream) calc(100% - 160px), var(--navy-950) calc(100% - 160px)); }
+.section-contact { padding-top: calc(var(--nav-h) + 28px); background: linear-gradient(var(--cream) calc(100% - 160px), var(--navy-950) calc(100% - 160px)); }
 .contact {
   position: relative; overflow: hidden; isolation: isolate;
   display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center;
@@ -558,7 +558,7 @@ p { margin: 0; }
   .stats .stat:last-child { grid-column: 1 / -1; }
   .editor-code { font-size: .8rem; padding: 20px; }
   .steps { grid-template-columns: 1fr; gap: 36px; }
-  .section-contact { padding-top: 20px; }
+  .section-contact { padding-top: calc(var(--nav-h) + 16px); }
   .contact { padding: 32px 20px; border-radius: 24px; gap: 36px; }
   .contact .btn-wa { width: 100%; }
   .form { padding: 22px 18px; }
@@ -571,4 +571,14 @@ p { margin: 0; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition-duration: .01ms !important; }
   .js .reveal { opacity: 1; transform: none; }
+}
+
+/* En escritorio, cada sección ocupa la pantalla y su contenido queda centrado
+   debajo del menú, así al tocar el índice se ve la sección entera y prolija. */
+@media (min-width: 1025px) and (min-height: 640px) {
+  #servicios, #quienes-somos, #como-trabajamos {
+    min-height: 100vh; min-height: 100svh;
+    display: flex; flex-direction: column; justify-content: center;
+    padding: calc(var(--nav-h) + 40px) 0 56px;
+  }
 }
