@@ -2,38 +2,40 @@
 
 Landing page de **sinter** (desarrollo web, tiendas online y software a medida).
 
-Es un sitio estático: todo vive en `static/` (`index.html`, `css/`, `js/`, `img/`).
+Es un sitio estático (HTML + CSS + JS, sin build ni backend). Todo vive en `public/`:
+
+```
+public/
+├── index.html
+├── css/styles.css
+├── js/main.js
+└── img/
+```
 
 ## Desplegar en Vercel
 
-El repo ya incluye `vercel.json`, así que no hace falta configurar nada:
-
 1. En [vercel.com/new](https://vercel.com/new) importá este repositorio.
-2. Dejá todo como viene (Framework Preset: **Other**). Vercel toma la carpeta `static/` como salida.
+2. Dejá todo como viene (Framework Preset: **Other**). La configuración está en `vercel.json`.
 3. Deploy. Cada push a la rama principal vuelve a desplegar solo.
 
-O desde la terminal, con la CLI de Vercel:
+O desde la terminal:
 
 ```bash
-npx vercel --prod
+npm run deploy
 ```
 
 ## Correr en local
 
-Con Go (sirve `static/` en http://localhost:8080):
+Necesitás Node.js instalado:
 
 ```bash
-go run .
+npm run dev
 ```
 
-O con cualquier servidor estático, por ejemplo:
-
-```bash
-npx serve static
-```
+y abrí http://localhost:3000. También podés abrir `public/index.html` directo en el navegador.
 
 ## Formulario de contacto
 
 El formulario no necesita backend: al enviarlo arma el mensaje y abre WhatsApp
 (`+54 249 437-1168`) con el texto listo para mandar. El número se cambia en
-`static/js/main.js` (`WHATSAPP`) y en los links `wa.me` de `static/index.html`.
+`public/js/main.js` (`WHATSAPP`) y en los links `wa.me` de `public/index.html`.

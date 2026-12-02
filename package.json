@@ -1,0 +1,9 @@
+{
+  "name": "sinter-landing",
+  "private": true,
+  "description": "Landing de sinter: sitio estático listo para Vercel",
+  "scripts": {
+    "dev": "npx --yes serve@14 public -l 3000",
+    "deploy": "npx --yes vercel --prod"
+  }
+}

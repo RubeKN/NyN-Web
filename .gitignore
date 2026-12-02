@@ -1,9 +1,3 @@
-# Binarios de Go
-tmp/
-*.exe
-
-# Vercel
+node_modules/
 .vercel
-
-# Sistema
 .DS_Store
