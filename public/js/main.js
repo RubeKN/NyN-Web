@@ -18,7 +18,10 @@
     nav.classList.toggle("is-scrolled", window.scrollY > 24);
     if (wa && contacto) {
       var r = contacto.getBoundingClientRect();
-      wa.classList.toggle("is-hidden", r.top < window.innerHeight * 0.6 && r.bottom > 0);
+      var hero = document.getElementById("inicio");
+      var enInicio = hero && window.scrollY < hero.offsetHeight * 0.6;
+      var enContacto = r.top < window.innerHeight * 0.6 && r.bottom > 0;
+      wa.classList.toggle("is-hidden", enInicio || enContacto);
     }
     if (toTop) {
       toTop.classList.toggle("is-visible", window.scrollY > window.innerHeight * 0.8);
