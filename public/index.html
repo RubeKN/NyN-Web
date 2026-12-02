@@ -17,8 +17,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/styles.css?v=18">
-  <link rel="stylesheet" href="/css/dev.css?v=1">
+  <link rel="stylesheet" href="/css/styles.css?v=19">
+  <link rel="stylesheet" href="/css/dev.css?v=3">
   <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
@@ -44,91 +44,114 @@
 
     <!-- HERO -->
     <section id="inicio" class="hero">
-      <div class="hero-bg" aria-hidden="true">
-        <div class="hero-grid"></div>
-        <div class="orb orb-1"></div>
-        <div class="orb orb-2"></div>
+      <div class="sky" aria-hidden="true">
+        <svg class="sky-svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <linearGradient id="skyg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a2133"/><stop offset=".6" stop-color="#262940"/><stop offset="1" stop-color="#3b3049"/></linearGradient>
+            <filter id="nube" x="-30%" y="-80%" width="160%" height="260%"><feTurbulence type="fractalNoise" baseFrequency=".008 .022" numOctaves="4" seed="4"/><feDisplacementMap in="SourceGraphic" scale="90" xChannelSelector="R" yChannelSelector="G"/></filter>
+            <filter id="nube2" x="-30%" y="-80%" width="160%" height="260%"><feTurbulence type="fractalNoise" baseFrequency=".012 .03" numOctaves="3" seed="9"/><feDisplacementMap in="SourceGraphic" scale="60" xChannelSelector="R" yChannelSelector="G"/></filter>
+            <radialGradient id="velo" cx=".5" cy=".42" r=".55"><stop offset="0" stop-color="#191a28" stop-opacity=".55"/><stop offset="1" stop-color="#191a28" stop-opacity="0"/></radialGradient>
+          </defs>
+          <rect width="1600" height="1000" fill="url(#skyg)"/>
+          <g fill="#fff"><circle cx="518" cy="151" r="0.7" opacity="0.39"/><circle cx="857" cy="366" r="0.7" opacity="0.90"/><circle cx="344" cy="86" r="1.4" opacity="0.39"/><circle cx="145" cy="425" r="1.8" opacity="0.42"/><circle cx="357" cy="627" r="0.7" opacity="0.70"/><circle cx="635" cy="976" r="0.7" opacity="0.68"/><circle cx="213" cy="419" r="1.8" opacity="0.42"/><circle cx="494" cy="816" r="0.9" opacity="0.41"/><circle cx="914" cy="188" r="0.7" opacity="0.68"/><circle cx="100" cy="60" r="0.9" opacity="0.65"/><circle cx="851" cy="777" r="1.4" opacity="0.70"/><circle cx="725" cy="300" r="0.9" opacity="0.77"/><circle cx="391" cy="574" r="1.8" opacity="0.65"/><circle cx="550" cy="449" r="1.8" opacity="0.94"/><circle cx="189" cy="418" r="1.1" opacity="0.44"/><circle cx="782" cy="39" r="0.7" opacity="0.81"/><circle cx="917" cy="875" r="1.1" opacity="0.55"/><circle cx="560" cy="497" r="1.4" opacity="0.39"/><circle cx="150" cy="270" r="0.7" opacity="0.39"/><circle cx="1122" cy="647" r="1.4" opacity="0.52"/><circle cx="617" cy="669" r="0.7" opacity="0.91"/><circle cx="569" cy="611" r="1.4" opacity="0.39"/><circle cx="1229" cy="129" r="0.9" opacity="0.59"/><circle cx="1467" cy="497" r="0.9" opacity="0.62"/><circle cx="879" cy="883" r="1.4" opacity="0.87"/><circle cx="445" cy="415" r="1.1" opacity="0.76"/><circle cx="609" cy="231" r="0.7" opacity="0.46"/><circle cx="371" cy="233" r="1.4" opacity="0.85"/><circle cx="292" cy="282" r="0.9" opacity="0.60"/><circle cx="591" cy="566" r="0.9" opacity="0.76"/><circle cx="825" cy="618" r="0.7" opacity="0.62"/><circle cx="1394" cy="952" r="1.8" opacity="0.59"/><circle cx="638" cy="104" r="1.4" opacity="0.39"/><circle cx="108" cy="209" r="0.9" opacity="0.42"/><circle cx="961" cy="102" r="1.8" opacity="0.44"/><circle cx="162" cy="364" r="0.7" opacity="0.39"/><circle cx="333" cy="376" r="1.1" opacity="0.92"/><circle cx="964" cy="474" r="0.7" opacity="0.86"/><circle cx="1589" cy="466" r="1.4" opacity="0.54"/><circle cx="231" cy="750" r="1.1" opacity="0.64"/><circle cx="1107" cy="516" r="0.9" opacity="0.92"/><circle cx="845" cy="147" r="1.8" opacity="0.90"/><circle cx="1213" cy="298" r="0.7" opacity="0.77"/><circle cx="418" cy="367" r="0.9" opacity="0.56"/><circle cx="356" cy="542" r="1.8" opacity="0.55"/><circle cx="357" cy="812" r="0.9" opacity="0.83"/><circle cx="1309" cy="740" r="0.9" opacity="0.47"/><circle cx="788" cy="731" r="0.7" opacity="0.82"/><circle cx="756" cy="194" r="1.8" opacity="0.92"/><circle cx="716" cy="937" r="1.1" opacity="0.92"/><circle cx="583" cy="220" r="0.9" opacity="0.63"/><circle cx="540" cy="483" r="1.8" opacity="0.85"/><circle cx="767" cy="653" r="0.7" opacity="0.85"/><circle cx="192" cy="389" r="0.9" opacity="0.64"/><circle cx="286" cy="789" r="1.1" opacity="0.40"/><circle cx="1514" cy="722" r="1.4" opacity="0.59"/><circle cx="1515" cy="725" r="0.9" opacity="0.95"/><circle cx="44" cy="591" r="1.4" opacity="0.83"/><circle cx="234" cy="827" r="1.4" opacity="0.74"/><circle cx="561" cy="549" r="0.9" opacity="0.36"/><circle cx="1279" cy="726" r="0.7" opacity="0.67"/><circle cx="1494" cy="434" r="0.9" opacity="0.85"/><circle cx="338" cy="252" r="1.1" opacity="0.65"/><circle cx="1222" cy="326" r="1.8" opacity="0.60"/><circle cx="210" cy="910" r="1.1" opacity="0.89"/><circle cx="1060" cy="815" r="1.8" opacity="0.60"/><circle cx="1468" cy="502" r="1.8" opacity="0.44"/><circle cx="817" cy="873" r="0.9" opacity="0.72"/><circle cx="1242" cy="150" r="0.9" opacity="0.63"/><circle cx="1160" cy="556" r="1.1" opacity="0.76"/><circle cx="849" cy="482" r="0.7" opacity="0.88"/><circle cx="91" cy="191" r="0.7" opacity="0.81"/><circle cx="812" cy="562" r="0.7" opacity="0.62"/><circle cx="980" cy="506" r="1.8" opacity="0.47"/><circle cx="443" cy="508" r="1.4" opacity="0.65"/><circle cx="396" cy="523" r="1.1" opacity="0.90"/><circle cx="1428" cy="203" r="1.4" opacity="0.43"/><circle cx="195" cy="442" r="0.7" opacity="0.75"/><circle cx="685" cy="213" r="1.1" opacity="0.82"/><circle cx="1435" cy="154" r="1.1" opacity="0.44"/><circle cx="1413" cy="968" r="0.9" opacity="0.80"/><circle cx="151" cy="885" r="0.9" opacity="0.94"/><circle cx="1332" cy="161" r="1.4" opacity="0.95"/><circle cx="646" cy="421" r="1.1" opacity="0.54"/><circle cx="1155" cy="19" r="1.8" opacity="0.63"/><circle cx="1125" cy="384" r="1.8" opacity="0.72"/><circle cx="820" cy="64" r="0.9" opacity="0.93"/><circle cx="168" cy="266" r="0.7" opacity="0.89"/><circle cx="290" cy="756" r="1.4" opacity="0.86"/><circle cx="1082" cy="946" r="1.4" opacity="0.44"/><circle cx="1471" cy="571" r="1.1" opacity="0.40"/><circle cx="92" cy="688" r="1.4" opacity="0.89"/><circle cx="430" cy="17" r="0.7" opacity="0.83"/><circle cx="134" cy="856" r="0.7" opacity="0.51"/><circle cx="195" cy="12" r="1.8" opacity="0.60"/><circle cx="1465" cy="622" r="0.7" opacity="0.67"/><circle cx="381" cy="109" r="0.9" opacity="0.51"/><circle cx="290" cy="932" r="1.1" opacity="0.67"/><circle cx="329" cy="446" r="0.9" opacity="0.51"/><circle cx="1286" cy="994" r="0.7" opacity="0.36"/><circle cx="1173" cy="551" r="0.9" opacity="0.66"/><circle cx="393" cy="447" r="1.4" opacity="0.74"/><circle cx="873" cy="889" r="1.8" opacity="0.53"/><circle cx="344" cy="230" r="0.9" opacity="0.85"/><circle cx="1131" cy="636" r="1.4" opacity="0.94"/><circle cx="1571" cy="837" r="0.7" opacity="0.39"/><circle cx="1185" cy="256" r="0.9" opacity="0.38"/><circle cx="1064" cy="381" r="1.8" opacity="0.75"/><circle cx="451" cy="242" r="1.1" opacity="0.38"/><circle cx="297" cy="269" r="0.7" opacity="0.51"/><circle cx="1539" cy="973" r="1.8" opacity="0.54"/><circle cx="55" cy="882" r="0.9" opacity="0.56"/><circle cx="2" cy="382" r="1.4" opacity="0.52"/><circle cx="1050" cy="248" r="0.7" opacity="0.40"/><circle cx="1307" cy="144" r="1.8" opacity="0.38"/><circle cx="36" cy="304" r="0.9" opacity="0.40"/><circle cx="1532" cy="853" r="0.9" opacity="0.74"/><circle cx="1146" cy="879" r="1.4" opacity="0.81"/><circle cx="1153" cy="494" r="1.1" opacity="0.78"/><circle cx="1029" cy="44" r="1.8" opacity="0.73"/><circle cx="1174" cy="812" r="0.9" opacity="0.90"/><circle cx="1205" cy="568" r="0.7" opacity="0.85"/><circle cx="934" cy="893" r="0.9" opacity="0.40"/><circle cx="67" cy="637" r="0.7" opacity="0.58"/><circle cx="722" cy="51" r="0.7" opacity="0.73"/><circle cx="1089" cy="489" r="0.7" opacity="0.62"/><circle cx="112" cy="933" r="1.8" opacity="0.41"/><circle cx="842" cy="746" r="1.4" opacity="0.50"/><circle cx="119" cy="266" r="0.9" opacity="0.49"/><circle cx="1040" cy="460" r="1.4" opacity="0.40"/><circle cx="1457" cy="287" r="0.7" opacity="0.72"/><circle cx="1028" cy="77" r="0.9" opacity="0.55"/><circle cx="1042" cy="693" r="1.8" opacity="0.69"/><circle cx="20" cy="61" r="1.1" opacity="0.93"/><circle cx="159" cy="218" r="1.4" opacity="0.52"/><circle cx="826" cy="465" r="1.4" opacity="0.81"/><circle cx="1589" cy="549" r="1.1" opacity="0.94"/><circle cx="1498" cy="18" r="1.4" opacity="0.40"/><circle cx="811" cy="995" r="1.1" opacity="0.58"/><circle cx="1466" cy="931" r="0.7" opacity="0.70"/><circle cx="227" cy="524" r="1.1" opacity="0.43"/><circle cx="1312" cy="509" r="0.7" opacity="0.77"/><circle cx="370" cy="898" r="1.4" opacity="0.59"/><circle cx="255" cy="950" r="1.4" opacity="0.59"/><circle cx="1163" cy="416" r="1.4" opacity="0.54"/><circle cx="1344" cy="2" r="1.1" opacity="0.85"/><circle cx="192" cy="926" r="0.7" opacity="0.89"/><circle cx="464" cy="372" r="1.4" opacity="0.58"/><circle cx="1392" cy="76" r="1.4" opacity="0.80"/><circle cx="1367" cy="281" r="0.7" opacity="0.85"/><circle cx="457" cy="936" r="0.9" opacity="0.93"/><circle cx="698" cy="316" r="1.1" opacity="0.82"/><circle cx="684" cy="29" r="1.4" opacity="0.90"/><circle cx="1505" cy="549" r="0.7" opacity="0.38"/><circle cx="1172" cy="451" r="0.9" opacity="0.74"/><circle cx="458" cy="49" r="1.8" opacity="0.43"/><circle cx="755" cy="344" r="1.1" opacity="0.50"/><circle cx="1182" cy="653" r="1.4" opacity="0.74"/><circle cx="481" cy="557" r="1.4" opacity="0.42"/><circle cx="1029" cy="75" r="1.8" opacity="0.89"/><circle cx="795" cy="220" r="1.1" opacity="0.95"/><circle cx="720" cy="140" r="0.9" opacity="0.50"/><circle cx="280" cy="556" r="1.1" opacity="0.49"/><circle cx="413" cy="570" r="0.7" opacity="0.80"/><circle cx="660" cy="414" r="1.8" opacity="0.48"/><circle cx="432" cy="752" r="1.4" opacity="0.52"/><circle cx="1548" cy="126" r="1.8" opacity="0.67"/><circle cx="1264" cy="849" r="0.7" opacity="0.51"/><circle cx="398" cy="400" r="1.4" opacity="0.61"/><circle cx="499" cy="814" r="0.7" opacity="0.43"/><circle cx="680" cy="764" r="1.4" opacity="0.93"/><circle cx="784" cy="73" r="1.8" opacity="0.86"/><circle cx="1556" cy="248" r="0.7" opacity="0.48"/><circle cx="243" cy="972" r="0.7" opacity="0.91"/><circle cx="1155" cy="647" r="1.4" opacity="0.40"/><circle cx="1243" cy="1" r="0.9" opacity="0.49"/><circle cx="1472" cy="646" r="1.1" opacity="0.93"/><circle cx="1002" cy="528" r="1.4" opacity="0.77"/><circle cx="179" cy="70" r="1.8" opacity="0.92"/><circle cx="307" cy="261" r="1.8" opacity="0.35"/><circle cx="860" cy="996" r="1.1" opacity="0.93"/><circle cx="1031" cy="884" r="1.4" opacity="0.67"/><circle cx="875" cy="29" r="1.4" opacity="0.77"/><circle cx="492" cy="22" r="1.4" opacity="0.88"/><circle cx="1035" cy="81" r="0.9" opacity="0.75"/><circle cx="1480" cy="227" r="0.7" opacity="0.77"/><circle cx="1149" cy="362" r="1.4" opacity="0.47"/><circle cx="1275" cy="739" r="1.8" opacity="0.39"/><circle cx="793" cy="200" r="0.9" opacity="0.49"/><circle cx="354" cy="760" r="1.1" opacity="0.42"/><circle cx="998" cy="610" r="0.9" opacity="0.64"/><circle cx="1457" cy="56" r="1.8" opacity="0.44"/><circle cx="630" cy="213" r="1.8" opacity="0.44"/><circle cx="83" cy="60" r="1.4" opacity="0.62"/><circle cx="1139" cy="314" r="0.7" opacity="0.95"/><circle cx="1491" cy="329" r="0.9" opacity="0.74"/><circle cx="840" cy="468" r="1.1" opacity="0.75"/><circle cx="606" cy="374" r="1.1" opacity="0.62"/><circle cx="174" cy="78" r="0.7" opacity="0.56"/><circle cx="1529" cy="124" r="0.9" opacity="0.58"/><circle cx="1230" cy="309" r="1.4" opacity="0.40"/><circle cx="1128" cy="196" r="1.8" opacity="0.90"/><circle cx="309" cy="364" r="1.4" opacity="0.37"/><circle cx="657" cy="812" r="1.4" opacity="0.37"/><circle cx="56" cy="63" r="0.7" opacity="0.50"/><circle cx="1196" cy="899" r="1.1" opacity="0.57"/><circle cx="536" cy="954" r="0.7" opacity="0.51"/><circle cx="1147" cy="316" r="1.1" opacity="0.53"/><circle cx="1155" cy="596" r="0.7" opacity="0.36"/><circle cx="374" cy="475" r="1.4" opacity="0.92"/><circle cx="618" cy="251" r="1.4" opacity="0.84"/><circle cx="212" cy="497" r="0.7" opacity="0.83"/><circle cx="1182" cy="823" r="0.9" opacity="0.71"/><circle cx="524" cy="320" r="1.1" opacity="0.82"/><circle cx="953" cy="512" r="1.4" opacity="0.80"/><circle cx="396" cy="65" r="0.7" opacity="0.64"/><circle cx="871" cy="161" r="1.4" opacity="0.88"/><circle cx="1581" cy="265" r="0.7" opacity="0.48"/><circle cx="674" cy="988" r="1.4" opacity="0.45"/><circle cx="213" cy="461" r="0.9" opacity="0.80"/></g>
+          <g filter="url(#nube)" fill="#4a4461" opacity=".6"><ellipse cx="260" cy="180" rx="300" ry="40"/><ellipse cx="1250" cy="150" rx="340" ry="46"/><ellipse cx="800" cy="300" rx="260" ry="30"/><ellipse cx="150" cy="520" rx="260" ry="60"/><ellipse cx="1450" cy="560" rx="240" ry="70"/><ellipse cx="620" cy="90" rx="200" ry="24"/><ellipse cx="1100" cy="420" rx="220" ry="34"/><ellipse cx="420" cy="380" rx="180" ry="26"/></g>
+          <g filter="url(#nube2)" fill="#7a6f8f" opacity=".28"><ellipse cx="260" cy="166" rx="240" ry="40"/><ellipse cx="1250" cy="136" rx="272" ry="46"/><ellipse cx="800" cy="286" rx="208" ry="30"/><ellipse cx="150" cy="506" rx="208" ry="60"/><ellipse cx="1450" cy="546" rx="192" ry="70"/><ellipse cx="620" cy="76" rx="160" ry="24"/><ellipse cx="1100" cy="406" rx="176" ry="34"/><ellipse cx="420" cy="366" rx="144" ry="26"/></g>
+          <g filter="url(#nube)" fill="#c08a72" opacity=".55"><ellipse cx="40" cy="980" rx="260" ry="240"/><ellipse cx="1580" cy="1000" rx="260" ry="220"/><ellipse cx="160" cy="860" rx="200" ry="90"/><ellipse cx="1480" cy="860" rx="180" ry="80"/></g>
+          <rect width="1600" height="1000" fill="url(#velo)"/>
+        </svg>
       </div>
 
-      <div class="container hero-inner">
-        <div class="hero-copy">
-          <span class="eyebrow eyebrow-dark reveal"><span class="pulse"></span>Desarrollo a tu medida</span>
-          <h1 class="reveal" style="--d:80ms">Software que hace <em class="accent">crecer</em> tu negocio.</h1>
-          <p class="lead reveal" style="--d:160ms">Diseñamos y desarrollamos páginas web, tiendas online y sistemas a medida. Trabajás directo con el equipo que construye tu proyecto, de principio a fin, sin intermediarios.</p>
-          <div class="hero-actions reveal" style="--d:240ms">
-            <a href="#contacto" class="btn btn-copper btn-lg">Hablemos de tu proyecto
-              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </a>
-            <a href="#servicios" class="btn btn-ghost btn-lg">Ver servicios</a>
-          </div>
+      <div class="container hero-center">
+        <span class="eyebrow reveal">Desarrollo a tu medida</span>
+        <h1 class="reveal" style="--d:80ms">Software que hace<br>crecer tu negocio.</h1>
+        <p class="lead reveal" style="--d:160ms">Diseñamos y desarrollamos páginas web, tiendas online y sistemas a medida. Trabajás directo con el equipo que construye tu proyecto, de principio a fin.</p>
+        <div class="hero-actions reveal" style="--d:240ms">
+          <a href="#contacto" class="btn btn-copper btn-lg">Hablemos
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a href="#servicios" class="btn btn-ghost btn-lg">Servicios</a>
         </div>
+      </div>
 
-        <div class="hero-visual reveal" style="--d:200ms" aria-hidden="true">
-          <svg width="0" height="0" style="position:absolute">
-            <symbol id="g-shirt" viewBox="0 0 100 100"><path d="M36 12 21 18 8 36l12 8 6-6v54h48V38l6 6 12-8-13-18-15-6c-3 6-8 9-14 9s-11-3-14-9Z"/></symbol>
-            <symbol id="g-pants" viewBox="0 0 100 100"><path d="M27 8h46l7 84H59L50 38l-9 54H20Z"/></symbol>
-            <symbol id="g-coat" viewBox="0 0 100 100"><path d="M35 8 20 15 9 40l3 52h18V44l3-4v52h34V40l3 4v48h18l3-52-11-25-15-7-15 22Z"/></symbol>
-          </svg>
-          <div class="stage">
+      <div class="container">
+        <div class="app reveal" style="--d:300ms" aria-hidden="true">
+          <div class="app-bar">
+            <span class="app-crumb"><i class="app-logo"></i><em>/</em><b>tu-marca</b><svg viewBox="0 0 12 12"><path d="m3 4.5 3 3 3-3"/></svg><em>/</em><b>producción</b><svg viewBox="0 0 12 12"><path d="m3 4.5 3 3 3-3"/></svg></span>
+            <span class="app-tabs"><span class="on">Tienda</span><span>Panel</span><span>Pedidos</span><span>Ajustes</span></span>
+            <span class="app-av"></span>
+          </div>
+          <div class="app-canvas">
+            <span class="app-tools"><i></i><i></i><i></i></span>
+            <span class="app-sync">Publicado</span>
+            <div class="hero-visual reveal" style="--d:200ms" aria-hidden="true">
+              <svg width="0" height="0" style="position:absolute">
+                <symbol id="g-shirt" viewBox="0 0 100 100"><path d="M36 12 21 18 8 36l12 8 6-6v54h48V38l6 6 12-8-13-18-15-6c-3 6-8 9-14 9s-11-3-14-9Z"/></symbol>
+                <symbol id="g-pants" viewBox="0 0 100 100"><path d="M27 8h46l7 84H59L50 38l-9 54H20Z"/></symbol>
+                <symbol id="g-coat" viewBox="0 0 100 100"><path d="M35 8 20 15 9 40l3 52h18V44l3-4v52h34V40l3 4v48h18l3-52-11-25-15-7-15 22Z"/></symbol>
+              </svg>
+              <div class="stage">
 
-            <!-- Tienda online -->
-            <div class="win store">
-              <div class="win-bar"><i></i><i></i><i></i><span class="win-url">tumarca.com.ar</span></div>
-              <div class="st-nav">
-                <b>tu marca</b>
-                <span>Mujer</span><span>Hombre</span><span>Novedades</span>
-                <em class="st-bag">2</em>
-              </div>
-              <div class="st-hero">
-                <div class="st-copy">
-                  <small>Temporada otoño</small>
-                  <strong>Lo esencial,<br>bien hecho.</strong>
-                  <span class="st-btn">Ver colección</span>
-                </div>
-                <div class="st-img">
-                  <svg class="st-g1"><use href="#g-coat"/></svg>
-                  <svg class="st-g2"><use href="#g-shirt"/></svg>
-                  <span class="st-tag">Nuevo</span>
-                </div>
-              </div>
-            </div>
-
-            <!-- Panel de administración -->
-            <div class="win dash">
-              <div class="win-bar"><i></i><i></i><i></i><span class="win-url">Panel · tu marca</span></div>
-              <div class="pn-body">
-                <div class="pn-side">
-                  <span class="pn-logo"></span>
-                  <span></span><span class="on"></span><span></span><span></span>
-                </div>
-                <div class="pn-main">
-                  <div class="pn-head"><b>Productos</b><span class="pn-new">+ Nuevo</span></div>
-                  <div class="pn-kpis">
-                    <div><small>Ventas hoy</small><b>$ 248.900</b><em>▲ 12%</em></div>
-                    <div><small>Pedidos</small><b>18</b><em>▲ 4</em></div>
+                <!-- Tienda online -->
+                <div class="win store">
+                  <div class="win-bar"><i></i><i></i><i></i><span class="win-url">tumarca.com.ar</span></div>
+                  <div class="st-nav">
+                    <b>tu marca</b>
+                    <span>Mujer</span><span>Hombre</span><span>Novedades</span>
+                    <em class="st-bag">2</em>
                   </div>
-                  <div class="pn-table">
-                    <div class="pn-th"><span>Producto</span><span>Stock</span><span>Precio</span></div>
-                    <div class="pn-tr is-edit"><span><i class="c1"></i>Camisa lino</span><span>24</span><span class="pn-input" data-precio>$ 32.000</span></div>
-                    <div class="pn-tr"><span><i class="c2"></i>Sweater</span><span>12</span><span>$ 38.000</span></div>
-                    <div class="pn-tr"><span><i class="c3"></i>Pantalón</span><span>31</span><span>$ 41.000</span></div>
+                  <div class="st-hero">
+                    <div class="st-copy">
+                      <small>Temporada otoño</small>
+                      <strong>Lo esencial,<br>bien hecho.</strong>
+                      <span class="st-btn">Ver colección</span>
+                    </div>
+                    <div class="st-img">
+                      <svg class="st-g1"><use href="#g-coat"/></svg>
+                      <svg class="st-g2"><use href="#g-shirt"/></svg>
+                      <span class="st-tag">Nuevo</span>
+                    </div>
                   </div>
-                  <div class="pn-toast">✓ Precio actualizado en la tienda</div>
                 </div>
-              </div>
-            </div>
 
-            <!-- Celular -->
-            <div class="phone">
-              <div class="phone-notch"></div>
-              <div class="phone-screen">
-                <div class="ph-top"><b>tu marca</b><em class="st-bag">2</em></div>
-                <div class="ph-img"><svg><use href="#g-shirt"/></svg></div>
-                <small>Temporada otoño</small>
-                <strong>Camisa lino</strong>
-                <em class="ph-price" data-precio>$ 32.000</em>
-                <div class="ph-sizes"><span>S</span><span class="on">M</span><span>L</span></div>
-                <span class="ph-btn">Agregar al carrito</span>
+                <!-- Panel de administración -->
+                <div class="win dash">
+                  <div class="win-bar"><i></i><i></i><i></i><span class="win-url">Panel · tu marca</span></div>
+                  <div class="pn-body">
+                    <div class="pn-side">
+                      <span class="pn-logo"></span>
+                      <span></span><span class="on"></span><span></span><span></span>
+                    </div>
+                    <div class="pn-main">
+                      <div class="pn-head"><b>Productos</b><span class="pn-new">+ Nuevo</span></div>
+                      <div class="pn-kpis">
+                        <div><small>Ventas hoy</small><b>$ 248.900</b><em>▲ 12%</em></div>
+                        <div><small>Pedidos</small><b>18</b><em>▲ 4</em></div>
+                      </div>
+                      <div class="pn-table">
+                        <div class="pn-th"><span>Producto</span><span>Stock</span><span>Precio</span></div>
+                        <div class="pn-tr is-edit"><span><i class="c1"></i>Camisa lino</span><span>24</span><span class="pn-input" data-precio>$ 32.000</span></div>
+                        <div class="pn-tr"><span><i class="c2"></i>Sweater</span><span>12</span><span>$ 38.000</span></div>
+                        <div class="pn-tr"><span><i class="c3"></i>Pantalón</span><span>31</span><span>$ 41.000</span></div>
+                      </div>
+                      <div class="pn-toast">✓ Precio actualizado en la tienda</div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Celular -->
+                <div class="phone">
+                  <div class="phone-notch"></div>
+                  <div class="phone-screen">
+                    <div class="ph-top"><b>tu marca</b><em class="st-bag">2</em></div>
+                    <div class="ph-img"><svg><use href="#g-shirt"/></svg></div>
+                    <small>Temporada otoño</small>
+                    <strong>Camisa lino</strong>
+                    <em class="ph-price" data-precio>$ 32.000</em>
+                    <div class="ph-sizes"><span>S</span><span class="on">M</span><span>L</span></div>
+                    <span class="ph-btn">Agregar al carrito</span>
+                  </div>
+                </div>
+
               </div>
             </div>
 
@@ -137,56 +160,71 @@
       </div>
     </section>
 
+    <!-- MURO: lo que puede tener tu negocio -->
+    <section class="wall" aria-label="Lo que podemos construir para tu negocio">
+      <ul class="wall-grid">
+        <li><svg viewBox="0 0 24 24"><path d="M3 4h2.5l2.2 11.2a1.5 1.5 0 0 0 1.5 1.2h8.3a1.5 1.5 0 0 0 1.5-1.1L21 8H6.3"/><circle cx="10" cy="20" r="1.3"/><circle cx="17" cy="20" r="1.3"/></svg>Tienda online</li>
+        <li><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h4"/></svg>Pagos online</li>
+        <li><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></svg>Panel de stock</li>
+        <li><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Turnos online</li>
+        <li><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Reportes</li>
+        <li><svg viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.6L3 20.5l1.4-5.2A8.5 8.5 0 1 1 21 11.5Z"/></svg>WhatsApp integrado</li>
+        <li><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z"/></svg>Dominio propio</li>
+        <li><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>SEO en Google</li>
+        <li><svg viewBox="0 0 24 24"><path d="M3 7l9 6 9-6"/><rect x="3" y="5" width="18" height="14" rx="2"/></svg>Correo con tu marca</li>
+        <li><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>Catálogo</li>
+        <li><svg viewBox="0 0 24 24"><path d="M3 7h11v10H3zM14 10h4l3 3v4h-7"/><circle cx="7" cy="18" r="1.6"/><circle cx="17" cy="18" r="1.6"/></svg>Envíos</li>
+        <li><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.4 8 8 9 4.6-1 8-4.5 8-9V6Z"/></svg>Sitio seguro</li>
+      </ul>
+    </section>
+
     <!-- SERVICIOS -->
-    <section id="servicios" class="section section-light">
+    <section id="servicios" class="section panel panel-blue" style="--acc:#7cc7c9;--acc-bg:rgba(124,199,201,.14)">
+      <div class="rail" aria-hidden="true"><span class="rail-ring"></span><span class="rail-train"><i></i><i></i><i></i><i></i><i></i></span></div>
       <div class="container">
-        <div class="section-head reveal">
+        <div class="sec-head reveal">
           <span class="eyebrow">Servicios</span>
-          <h2>Qué <em class="accent">hacemos</em></h2>
-          <p>Tres formas de llevar tu negocio a internet, todas construidas desde cero para lo que vos necesitás.</p>
+          <h2>Todo lo que tu negocio necesita,<br>en un solo lugar.</h2>
+          <p>Tres formas de llevar tu negocio a internet, todas construidas desde cero para lo que vos necesitás. Sin plantillas y con código propio. <a class="more" href="#contacto">Contanos tu idea <span>→</span></a></p>
         </div>
 
-        <div class="services">
-          <article class="service reveal">
-            <div class="service-icon">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2.5"/><path d="M3 8h18M8 21h8"/></svg>
-            </div>
-            <span class="service-num">01</span>
-            <h3>Desarrollo Web</h3>
+        <div class="features">
+          <article class="feature reveal">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2.5"/><path d="M3 8h18M8 21h8"/></svg>
+            <h3>Desarrollo web</h3>
             <p>Landing pages y sitios institucionales ultra rápidos, optimizados para Google y adaptados a cualquier celular o pantalla.</p>
             <ul class="tags"><li>Landing pages</li><li>Sitios institucionales</li><li>SEO</li></ul>
           </article>
-
-          <article class="service service-featured reveal" style="--d:90ms">
-            <div class="service-icon">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2.5l2.2 11.2a1.5 1.5 0 0 0 1.5 1.2h8.3a1.5 1.5 0 0 0 1.5-1.1L21 8H6.3"/><circle cx="10" cy="20" r="1.3"/><circle cx="17" cy="20" r="1.3"/></svg>
-            </div>
-            <span class="service-num">02</span>
-            <h3>E-Commerce</h3>
+          <article class="feature reveal" style="--d:90ms">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2.5l2.2 11.2a1.5 1.5 0 0 0 1.5 1.2h8.3a1.5 1.5 0 0 0 1.5-1.1L21 8H6.3"/><circle cx="10" cy="20" r="1.3"/><circle cx="17" cy="20" r="1.3"/></svg>
+            <h3>E-commerce</h3>
             <p>Tiendas online completas, seguras y fáciles de autogestionar para que empieces a vender las 24 horas sin fricciones.</p>
             <ul class="tags"><li>Catálogo</li><li>Pagos online</li><li>Autogestión</li></ul>
           </article>
-
-          <article class="service reveal" style="--d:180ms">
-            <div class="service-icon">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/></svg>
-            </div>
-            <span class="service-num">03</span>
-            <h3>Software a Medida</h3>
+          <article class="feature reveal" style="--d:180ms">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/></svg>
+            <h3>Software a medida</h3>
             <p>Sistemas internos, automatizaciones y herramientas de gestión diseñadas exactamente para los procesos de tu empresa.</p>
             <ul class="tags"><li>Sistemas internos</li><li>Automatizaciones</li><li>Gestión</li></ul>
           </article>
+        </div>
+
+        <div class="ideal reveal">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3v6a6 6 0 0 0 12 0V3M12 15v6M8 21h8"/></svg>
+          <b>Ideal para</b>
+          <span>Comercios</span><span>Profesionales</span><span>Emprendimientos</span><span>Pymes</span>
         </div>
       </div>
     </section>
 
     <!-- QUIÉNES SOMOS -->
-    <section id="quienes-somos" class="section section-dark">
+    <section id="quienes-somos" class="section panel panel-dark" style="--acc:#6fd39a;--acc-bg:rgba(111,211,154,.13)">
+      <div class="rail" aria-hidden="true"><span class="rail-ring"></span><span class="rail-train"><i></i><i></i><i></i><i></i><i></i></span></div>
       <div class="container about">
         <div class="about-copy">
-          <div class="section-head section-head-left reveal">
-            <span class="eyebrow eyebrow-dark">Nosotros</span>
-            <h2>Quiénes <em class="accent">somos</em></h2>
+          <div class="sec-head reveal">
+            <span class="eyebrow">Quiénes somos</span>
+            <h2>Un equipo chico,<br>con trato directo.</h2>
             <p>Un equipo comprometido con la calidad técnica y el éxito de tus ideas.</p>
           </div>
           <p class="reveal">Somos <strong>Nahuel y Nico</strong>, estudiantes de Ingeniería en Sistemas. Llevamos lo que aprendemos en la carrera a proyectos reales: diseñamos y programamos cada sitio desde cero, sin plantillas, pensando en lo que necesita tu negocio y no en lo que es más fácil de armar.</p>
@@ -217,19 +255,21 @@
 <span class="k">await</span> <span class="f">construir</span>({ aLaVista: <span class="n">true</span> });
 
 <span class="f">entregar</span>(); <span class="c">// y seguimos cerca</span><span class="caret"></span></code></pre>
+          <div class="editor-foot"><span class="copy">Copiar</span></div>
         </div>
       </div>
     </section>
 
     <!-- PROCESO -->
-    <section id="como-trabajamos" class="section section-light">
+    <section id="como-trabajamos" class="section panel panel-warm" style="--acc:#f0a46b;--acc-bg:rgba(217,119,58,.16)">
+      <div class="rail" aria-hidden="true"><span class="rail-ring"></span></div>
       <div class="container">
         <div class="flow">
           <div class="flow-copy reveal">
-            <div class="flow-rail" aria-hidden="true"><span class="flow-dot"></span><span class="flow-knob"><i></i><i></i><i></i><i></i></span></div>
+            <div class="flow-rail" aria-hidden="true"><span class="flow-knob"><i></i><i></i><i></i><i></i></span></div>
 
-            <span class="eyebrow">Proceso</span>
-            <h2>Cómo <em class="accent">trabajamos</em></h2>
+            <span class="eyebrow">Cómo trabajamos</span>
+            <h2>De la primera charla<br>a tu proyecto online.</h2>
             <p class="flow-lead">Un proceso simple y claro, para que sepas en todo momento en qué punto está tu proyecto.</p>
 
             <ol class="flow-list" role="tablist" aria-label="Etapas del proceso">
@@ -324,12 +364,13 @@
     </section>
 
     <!-- CONTACTO -->
-    <section id="contacto" class="section section-contact">
+    <section id="contacto" class="section panel panel-blue section-contact" style="--acc:#7cc7c9;--acc-bg:rgba(124,199,201,.14)">
+      <div class="rail" aria-hidden="true"><span class="rail-ring"></span><span class="rail-train"><i></i><i></i><i></i><i></i><i></i></span></div>
       <div class="container">
         <div class="contact reveal">
           <div class="contact-info">
-            <span class="eyebrow eyebrow-dark">Contacto</span>
-            <h2>¿Listo para <em class="accent">empezar</em>?</h2>
+            <span class="eyebrow">Contacto</span>
+            <h2>¿Listo para empezar?</h2>
             <p>Dejanos tus datos o escribinos directo. Te respondemos rápido para coordinar una reunión y evaluar tu proyecto sin compromiso.</p>
             <ul class="contact-list">
               <li>
@@ -411,6 +452,6 @@
     <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.04 0C5.5 0 .16 5.33.16 11.89c0 2.1.55 4.14 1.59 5.95L0 24l6.3-1.65a11.9 11.9 0 0 0 5.73 1.46h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.41-8.43zM12.04 21.8h-.01a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.74.98 1-3.64-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.46-4.44 9.88-9.88 9.88zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.87 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/></svg>
   </a>
 
-  <script src="/js/main.js?v=18" defer></script>
+  <script src="/js/main.js?v=19" defer></script>
 </body>
 </html>
