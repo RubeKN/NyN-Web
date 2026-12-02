@@ -83,8 +83,8 @@
 
   /* Hero: el panel cambia el precio y se actualiza en la tienda y el celular */
   var precios = ["$ 32.000", "$ 34.500", "$ 29.900"];
-  var input = document.querySelector(".ad-input");
-  var toast = document.querySelector(".ad-toast");
+  var input = document.querySelector(".pn-input");
+  var toast = document.querySelector(".pn-toast");
   var enTienda = document.querySelectorAll(".store [data-precio], .phone [data-precio]");
   var reducido = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (input && !reducido) {
