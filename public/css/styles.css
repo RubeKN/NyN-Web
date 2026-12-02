@@ -140,10 +140,12 @@ p { margin: 0; }
 }
 .nav-inner { height: 100%; display: flex; align-items: center; justify-content: space-between; max-width: 1200px; margin: 0 auto; padding: 0 24px; }
 
-.logo { display: inline-flex; align-items: center; gap: 6px; text-decoration: none; color: var(--cream); font: 800 1.75rem/1 "Syne", var(--font-display); letter-spacing: .06em; }
-.logo-mark { width: 1em; height: 1em; flex: none; fill: currentColor; transition: transform .4s var(--ease); }
-.logo:hover .logo-mark { transform: rotate(-6deg); }
-.logo span { font-size: .8em; }
+.logo { display: inline-flex; align-items: center; text-decoration: none; line-height: 0; }
+.logo-svg { height: 34px; width: auto; transition: transform .4s var(--ease); }
+.logo-svg .lc { fill: var(--cream); }
+.logo-svg .lo { fill: var(--copper); }
+.logo:hover .logo-svg { transform: translateY(-1px) scale(1.03); }
+.logo-light .logo-svg { height: 30px; }
 .nav-links { display: flex; align-items: center; gap: 6px; }
 .nav-links a:not(.btn) {
   position: relative;
@@ -474,7 +476,6 @@ p { margin: 0; }
 .footer { background: var(--navy-950); color: var(--muted-dark); padding: 80px 0 0; }
 .footer-inner { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 48px; padding-bottom: 48px; }
 .footer-brand p { margin-top: 16px; max-width: 380px; }
-.logo-light { font-size: 1.5rem; }
 .footer-links { display: flex; flex-direction: column; gap: 10px; }
 .footer-title { color: var(--cream); font-weight: 600; margin-bottom: 4px; }
 .footer a { text-decoration: none; transition: color .2s; }
@@ -558,7 +559,6 @@ p { margin: 0; }
   :root { --nav-h: 66px; }
   body { font-size: 16px; }
   .container, .nav-inner { padding: 0 16px; }
-  .logo { font-size: 1.45rem; }
   .nav-toggle { display: block; }
   .nav-links {
     position: fixed; top: var(--nav-h); left: 0; right: 0;
