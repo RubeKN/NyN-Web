@@ -505,6 +505,22 @@ p { margin: 0; }
 .wa-float svg { width: 32px; height: 32px; }
 .wa-float.is-hidden { opacity: 0; visibility: hidden; transform: scale(.6); }
 
+/* ---------- Volver arriba ---------- */
+.to-top-btn {
+  position: fixed; right: 30px; bottom: 96px; z-index: 90;
+  display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%;
+  background: rgba(4, 16, 31, 0.9); color: var(--cream);
+  border: 1px solid rgba(246, 244, 241, 0.18);
+  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 10px 24px -8px rgba(0, 0, 0, .5);
+  opacity: 0; visibility: hidden; transform: translateY(10px);
+  transition: opacity .3s, visibility .3s, transform .3s var(--ease), background-color .2s, border-color .2s;
+}
+.to-top-btn svg { width: 20px; height: 20px; }
+.to-top-btn.is-visible { opacity: 1; visibility: visible; transform: none; }
+.to-top-btn:hover { background: var(--copper); border-color: var(--copper); }
+.to-top-btn.solo { bottom: 22px; }
+
 /* ---------- Reveal ---------- */
 .js .reveal { opacity: 0; transform: translateY(24px); transition: opacity .9s var(--ease), transform .9s var(--ease); transition-delay: var(--d, 0ms); }
 .js .reveal.is-in { opacity: 1; transform: none; }
@@ -565,6 +581,8 @@ p { margin: 0; }
   .footer { padding-top: 56px; }
   .footer-inner { grid-template-columns: 1fr; gap: 32px; }
   .wa-float { right: 16px; bottom: 16px; width: 56px; height: 56px; }
+  .to-top-btn { right: 22px; bottom: 84px; }
+  .to-top-btn.solo { bottom: 16px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

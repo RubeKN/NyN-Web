@@ -7,6 +7,7 @@
   var links = document.querySelectorAll(".nav-links a");
   var wa = document.querySelector(".wa-float");
   var contacto = document.getElementById("contacto");
+  var toTop = document.querySelector(".to-top-btn");
 
   /* Año del footer */
   var anio = document.getElementById("anio");
@@ -18,6 +19,10 @@
     if (wa && contacto) {
       var r = contacto.getBoundingClientRect();
       wa.classList.toggle("is-hidden", r.top < window.innerHeight * 0.6 && r.bottom > 0);
+    }
+    if (toTop) {
+      toTop.classList.toggle("is-visible", window.scrollY > window.innerHeight * 0.8);
+      toTop.classList.toggle("solo", !!wa && wa.classList.contains("is-hidden"));
     }
   }
   window.addEventListener("scroll", onScroll, { passive: true });
