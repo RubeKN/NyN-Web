@@ -140,7 +140,7 @@ p { margin: 0; }
 }
 .nav-inner { height: 100%; display: flex; align-items: center; justify-content: space-between; max-width: 1200px; margin: 0 auto; padding: 0 24px; }
 
-.logo { display: inline-flex; align-items: center; gap: 11px; text-decoration: none; color: var(--cream); font: 800 1.75rem/1 "Syne", var(--font-display); letter-spacing: .06em; }
+.logo { display: inline-flex; align-items: center; gap: 6px; text-decoration: none; color: var(--cream); font: 800 1.75rem/1 "Syne", var(--font-display); letter-spacing: .06em; }
 .logo-mark { width: 1em; height: 1em; flex: none; fill: currentColor; transition: transform .4s var(--ease); }
 .logo:hover .logo-mark { transform: rotate(-6deg); }
 .nav-links { display: flex; align-items: center; gap: 6px; }
