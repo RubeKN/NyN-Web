@@ -1,0 +1,9 @@
+# Binarios de Go
+tmp/
+*.exe
+
+# Vercel
+.vercel
+
+# Sistema
+.DS_Store
