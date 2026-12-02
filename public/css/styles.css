@@ -143,6 +143,7 @@ p { margin: 0; }
 .logo { display: inline-flex; align-items: center; gap: 6px; text-decoration: none; color: var(--cream); font: 800 1.75rem/1 "Syne", var(--font-display); letter-spacing: .06em; }
 .logo-mark { width: 1em; height: 1em; flex: none; fill: currentColor; transition: transform .4s var(--ease); }
 .logo:hover .logo-mark { transform: rotate(-6deg); }
+.logo span { font-size: .8em; }
 .nav-links { display: flex; align-items: center; gap: 6px; }
 .nav-links a:not(.btn) {
   position: relative;
